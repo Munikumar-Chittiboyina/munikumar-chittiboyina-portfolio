@@ -2,7 +2,7 @@
 
 Single-page Java Full Stack Developer portfolio showcasing projects, internships, technical skills, and interactive UI built with React, Tailwind CSS, Framer Motion, and WebGL.
 
-**Live site:** https://YOUR-SITE-URL/
+**Live site:** https://my-portfolio-omega-ochre-97.vercel.app
 
 Built during the placement training program at [TAP Academy](https://thetapacademy.com/) (full-stack development, AI and augmented reality training).
 
