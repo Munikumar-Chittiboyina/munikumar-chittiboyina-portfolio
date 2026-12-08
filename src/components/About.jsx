@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import QRCode from "react-qr-code";
-import { aboutContent, personalInfo, socialLinks } from "../data/portfolioData";
+import { aboutContent, academy, personalInfo, socialLinks } from "../data/portfolioData";
 
 // Load portrait image safely if src/assets/about/profile.png exists
 const profileImageModules = import.meta.glob("../assets/about/profile.png", {
@@ -80,13 +80,13 @@ export default function About() {
                     {stackImage ? (
                       <img
                         src={stackImage}
-                        alt={personalInfo.name}
+                        alt={`${personalInfo.name} — ${personalInfo.title}, ${academy.name} student`}
                         className="w-full h-full object-cover object-top"
                       />
                     ) : (
                       <div
                         role="img"
-                        aria-label={personalInfo.name}
+                        aria-label={`${personalInfo.name} — ${personalInfo.title}, ${academy.name} student`}
                         className="w-full h-full flex flex-col items-center justify-center p-4 text-center bg-gradient-to-b from-gray-800 to-gray-950"
                       >
                         <span className="w-20 h-20 rounded-full bg-[#ff2a2a] text-white text-3xl font-black flex items-center justify-center mb-3 shadow-lg">
