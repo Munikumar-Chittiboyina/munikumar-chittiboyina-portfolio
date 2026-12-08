@@ -51,6 +51,14 @@ export const aboutContent = {
   techStack: ["Java", "Spring Boot", "React.js", "Hibernate", "MySQL"],
 };
 
+export const introVideo = {
+  badge: "Introduction",
+  heading: "Meet Me – My Introduction",
+  description:
+    "Hi, I'm Munikumar Chittiboyina, a Java Full Stack Developer focused on building reliable web applications with Java, Spring Boot, React.js, and MySQL.",
+  videoUrl: "/intro.mp4",
+};
+
 export const skillsContent = {
   badge: "My Process",
   heading: "Here's how I turn ideas into real-world products",
