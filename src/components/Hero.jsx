@@ -103,12 +103,12 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative w-full h-screen overflow-hidden bg-[#ff2a2a]"
+      className="relative w-full min-h-screen md:h-screen overflow-hidden bg-[#ff2a2a] pt-16 md:pt-0 flex flex-col md:block"
     >
-      {/* Background video fitted with object-contain so subjects never zoom-crop */}
+      {/* Background video fitted with object-contain; starts below mobile navbar and fills desktop */}
       <video
         ref={videoRef}
-        className="absolute inset-0 w-full h-full object-contain object-top md:object-right z-0"
+        className="relative w-full aspect-video object-contain object-top md:aspect-auto md:absolute md:inset-0 md:h-full md:object-right z-0"
         playsInline
         poster={heroPoster || undefined}
         onEnded={() => setIsPlaying(false)}
@@ -125,7 +125,7 @@ export default function Hero() {
       </div>
 
       {/* Main hero content container */}
-      <div className="absolute inset-0 z-20 max-w-7xl mx-auto px-6 md:px-12 pb-20 md:pb-[8%] flex flex-col md:flex-row justify-end md:justify-between items-start md:items-end gap-8">
+      <div className="relative z-20 md:absolute md:inset-0 w-full max-w-7xl mx-auto px-5 sm:px-6 md:px-12 pt-6 pb-12 md:pt-0 md:pb-[8%] flex-1 flex flex-col md:flex-row justify-end md:justify-between items-start md:items-end gap-6 md:gap-8">
         {/* Left block: mobile socials, headline, subtitle, and action pills */}
         <div className="max-w-2xl space-y-5">
           {/* Inline social icons on mobile/tablet */}

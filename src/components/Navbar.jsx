@@ -8,7 +8,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  // Track window scroll position to shrink navbar padding after 50px
+  // Track window scroll position to adjust navbar padding and contrast
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
@@ -25,29 +25,29 @@ export default function Navbar() {
       aria-label="Primary navigation"
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
         isOpen
-          ? "bg-[#ff2a2a] py-4"
+          ? "bg-[#ff2a2a] py-2.5 md:py-4 shadow-lg"
           : isScrolled
-            ? "bg-transparent py-4"
-            : "bg-transparent py-6"
+            ? "bg-black/80 backdrop-blur-md border-b border-white/10 py-2.5 md:py-4"
+            : "bg-gradient-to-b from-black/55 to-transparent md:bg-none py-2.5 md:py-6"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
-        {/* Left: Brand logo */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 flex justify-between items-center gap-3">
+        {/* Left: Brand logo scaled cleanly on mobile so it fits from 320px upward */}
         <a
           href="#"
-          className="text-white text-2xl font-black tracking-tight whitespace-nowrap"
+          className="text-white text-base sm:text-xl lg:text-2xl font-black tracking-tight whitespace-nowrap truncate min-w-0"
         >
           {personalInfo.brandName}
           <span className={isOpen ? "text-black" : "text-[#ff2a2a]"}>.</span>
         </a>
 
         {/* Centre: Desktop navigation links */}
-        <div className="hidden md:flex space-x-8">
+        <div className="hidden lg:flex items-center space-x-8 text-base">
           {navLinks.map((link) => (
             <a
               key={link}
               href={`#${link.toLowerCase()}`}
-              className="group relative text-white/80 hover:text-white font-medium transition-colors"
+              className="group relative text-white/80 hover:text-white font-medium transition-colors whitespace-nowrap"
             >
               {link}
               <span className="absolute -bottom-1 left-0 h-0.5 bg-red-500 w-0 group-hover:w-full transition-all duration-300" />
@@ -56,25 +56,25 @@ export default function Navbar() {
         </div>
 
         {/* Right: Desktop Hire Me pill button */}
-        <div className="hidden md:block">
+        <div className="hidden lg:block shrink-0">
           <a
             href={hireMeMailto}
-            className="px-6 py-2.5 rounded-full bg-white/10 border border-white/20 text-white font-semibold backdrop-blur-md hover:bg-white/20 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] transition-all duration-300"
+            className="px-6 py-2.5 rounded-full bg-white/10 border border-white/20 text-white text-base font-semibold backdrop-blur-md hover:bg-white/20 hover:shadow-[0_0_20px_rgba(255,255,255,0.35)] transition-all duration-300 whitespace-nowrap"
           >
             Hire Me
           </a>
         </div>
 
-        {/* Mobile hamburger toggle button */}
+        {/* Mobile/Tablet hamburger toggle button */}
         <button
           type="button"
           onClick={() => setIsOpen((prev) => !prev)}
           aria-label="Toggle navigation menu"
           aria-expanded={isOpen}
-          className="md:hidden text-white p-1 focus:outline-none cursor-pointer"
+          className="lg:hidden shrink-0 inline-flex items-center justify-center w-8 h-8 md:w-9 md:h-9 text-white focus:outline-none cursor-pointer"
         >
           <svg
-            className="w-7 h-7"
+            className="w-6 h-6"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -98,13 +98,13 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile dropdown menu */}
+      {/* Mobile/Tablet dropdown menu */}
       <div
-        className={`md:hidden absolute top-full left-0 w-full bg-[#ff2a2a] shadow-2xl overflow-hidden transition-all duration-300 ${
+        className={`lg:hidden absolute top-full left-0 w-full bg-[#ff2a2a] shadow-2xl overflow-hidden transition-all duration-300 ${
           isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0 pointer-events-none"
         }`}
       >
-        <div className="px-6 py-4 flex flex-col space-y-3">
+        <div className="px-4 sm:px-6 py-4 flex flex-col space-y-3">
           {navLinks.map((link) => (
             <a
               key={link}
