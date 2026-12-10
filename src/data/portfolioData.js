@@ -35,7 +35,7 @@ export const heroContent = {
   greeting: "Hi, I'm Munikumar Chittiboyina",
   titleHighlight: "Java Full Stack Developer",
   subtitle:
-    "Java Full Stack Developer with hands-on experience in building web applications using Java, Spring Boot, React.js, and MySQL.",
+    "Hi, I'm Munikumar Chittiboyina, an aspiring Java Full Stack Developer. I have completed my B.Tech in Computer Science and Engineering from Siddartha Educational Academy Group of Institutions. I have successfully completed my placement training at TAP Academy, where I enhanced my technical skills in Java, Spring Boot, SQL, HTML, CSS, JavaScript, and React. I enjoy developing real-world applications, solving programming challenges, and continuously improving my coding skills. My goal is to become a skilled software developer, contribute to innovative projects, and build efficient, scalable, and user-friendly applications. I'm always eager to learn, grow, and take on new challenges in the software industry.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
   ctaSecondary: {
     text: "Contact Me",
@@ -47,7 +47,7 @@ export const heroContent = {
 export const aboutContent = {
   heading: "Hello!",
   // HTML is rendered safely from this trusted local data file.
-  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Munikumar Chittiboyina</span>, a B.Tech Computer Science graduate based in Bengaluru, India, with strong knowledge of Java Full Stack Development and Object-Oriented Programming. I have built Food Delivery and E-Commerce applications using Java, Spring Boot, Hibernate, MySQL, HTML, CSS, and JavaScript while sharpening my skills through the placement training program at TAP Academy. I enjoy solving coding problems, learning new technologies, and building user-friendly web applications to contribute to real-world software projects.`,
+  bio: `Hi, I'm <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Munikumar Chittiboyina</span>, an aspiring Java Full Stack Developer. I have completed my B.Tech in Computer Science and Engineering from Siddartha Educational Academy Group of Institutions. I have successfully completed my placement training at TAP Academy, where I enhanced my technical skills in Java, Spring Boot, SQL, HTML, CSS, JavaScript, and React. I enjoy developing real-world applications, solving programming challenges, and continuously improving my coding skills. My goal is to become a skilled software developer, contribute to innovative projects, and build efficient, scalable, and user-friendly applications. I'm always eager to learn, grow, and take on new challenges in the software industry.`,
   techStack: ["Java", "Spring Boot", "React.js", "Hibernate", "MySQL"],
 };
 
