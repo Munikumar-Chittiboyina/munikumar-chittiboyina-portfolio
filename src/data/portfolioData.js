@@ -35,7 +35,7 @@ export const heroContent = {
   greeting: "Hi, I'm Munikumar Chittiboyina",
   titleHighlight: "Java Full Stack Developer",
   subtitle:
-    "Hi, I'm Munikumar Chittiboyina, an aspiring Java Full Stack Developer. I have completed my B.Tech in Computer Science and Engineering from Siddartha Educational Academy Group of Institutions. I have successfully completed my placement training at TAP Academy, where I enhanced my technical skills in Java, Spring Boot, SQL, HTML, CSS, JavaScript, and React. I enjoy developing real-world applications, solving programming challenges, and continuously improving my coding skills. My goal is to become a skilled software developer, contribute to innovative projects, and build efficient, scalable, and user-friendly applications. I'm always eager to learn, grow, and take on new challenges in the software industry.",
+    "Java Full Stack Developer with hands-on experience in building web applications using Java, Spring Boot, React.js, and MySQL.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
   ctaSecondary: {
     text: "Contact Me",
